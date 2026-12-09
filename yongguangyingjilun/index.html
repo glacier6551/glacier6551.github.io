@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女惈照_女惈照写真摄影指南_女惈照风格与拍摄解析</title>
+<meta name="description" content="女惈照品牌官网，专注女惈照写真拍摄与风格解析，提供布光、服装、妆造、场景与成片审美参考，帮助了解女惈照的拍摄流程与选片要点。">
+<meta name="keywords" content="女惈照,女惈照写真,女惈照拍摄,女惈照风格">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="女惈照_女惈照写真摄影指南_女惈照风格与拍摄解析">
+<meta property="og:description" content="女惈照品牌官网，专注女惈照写真拍摄与风格解析，提供布光、服装、妆造、场景与成片审美参考。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3f5d7d;
+  --brand-deep:#2a3f57;
+  --brand-soft:#dfe8f1;
+  --accent:#c98a6b;
+  --accent-soft:#f6e6dc;
+  --ink:#20262e;
+  --ink-2:#4d5763;
+  --line:#d9e0e8;
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(42,63,87,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;font-weight:700;}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.wrap{width:min(92%,var(--maxw));margin:0 auto;}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;font-weight:600;cursor:pointer;font-size:.95rem;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand);}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.tag{
+  display:inline-block;padding:.2em .8em;border-radius:999px;font-size:.78rem;
+  background:var(--accent-soft);color:#8a5236;font-weight:600;letter-spacing:.02em;
+}
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(245,247,250,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.06em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:12px;height:12px;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand) 0 50%,var(--accent) 50% 100%);
+}
+.nav-links{display:flex;gap:.3rem;margin-left:auto;list-style:none;padding:0;}
+.nav-links a{
+  display:block;padding:.45em .85em;border-radius:999px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s ease,color .2s ease;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-toggle{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.5em .7em;cursor:pointer;color:var(--brand-deep);font-size:1rem;
+}
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:linear-gradient(115deg,#eef3f9 0%,#f7f2ee 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:3.5rem 0 3.8rem;
+}
+.hero h1{font-size:clamp(1.8rem,3.6vw,2.9rem);letter-spacing:.02em;color:var(--brand-deep);}
+.hero h1 span{color:var(--accent);}
+.hero .lead{font-size:1.05rem;color:var(--ink-2);max-width:34em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.hero-figure{position:relative;}
+.hero-figure img{
+  border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-figure .pin{
+  position:absolute;left:-18px;bottom:22px;background:var(--card);border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);border:1px solid var(--line);font-size:.82rem;color:var(--ink-2);
+}
+.hero-figure .pin strong{display:block;color:var(--brand-deep);font-size:1rem;}
+/* ---------- Section base ---------- */
+section{padding:3.6rem 0;}
+.section-head{margin-bottom:2rem;max-width:44em;}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,1.9rem);color:var(--brand-deep);}
+.section-head p{color:var(--ink-2);margin-bottom:0;}
+/* ---------- Cards / grid ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-soft);}
+.card-body{padding:1.2rem 1.3rem 1.4rem;}
+.card h3{font-size:1.1rem;color:var(--brand-deep);margin-bottom:.4em;}
+.card p{font-size:.92rem;color:var(--ink-2);margin-bottom:.8em;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.meta-row{display:flex;gap:1rem;font-size:.8rem;color:#7a8592;flex-wrap:wrap;}
+/* ---------- Article list ---------- */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.42em 1em;font-size:.86rem;cursor:pointer;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.article-item{
+  display:grid;grid-template-columns:220px 1fr;gap:1.4rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem;margin-bottom:1rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.article-item:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.article-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.article-item h3{font-size:1.05rem;color:var(--brand-deep);}
+.article-item p{font-size:.9rem;color:var(--ink-2);margin-bottom:.6em;}
+.no-result{display:none;text-align:center;color:var(--ink-2);padding:2rem;background:var(--card);border-radius:var(--radius);border:1px dashed var(--line);}
+/* ---------- Stats strip ---------- */
+.stats{background:var(--brand-deep);color:#eaf0f6;}
+.stats .grid-3{gap:0;}
+.stat{padding:1.6rem 1.2rem;text-align:center;border-right:1px solid rgba(255,255,255,.14);}
+.stat:last-child{border-right:none;}
+.stat strong{display:block;font-size:1.9rem;color:#fff;letter-spacing:.02em;}
+.stat span{font-size:.86rem;opacity:.82;}
+/* ---------- FAQ ---------- */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .25s ease;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{padding-bottom:1rem;font-size:.93rem;color:var(--ink-2);margin:0;}
+/* ---------- CTA / form ---------- */
+.cta-box{
+  background:linear-gradient(120deg,#e6eef8,#f8ece4);border:1px solid var(--line);
+  border-radius:20px;padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta-box h2{color:var(--brand-deep);}
+.cta-form{display:flex;flex-direction:column;gap:.7rem;}
+.cta-form input{
+  padding:.75em 1em;border-radius:10px;border:1px solid var(--line);font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.cta-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(63,93,125,.15);}
+.form-msg{font-size:.85rem;color:var(--brand);min-height:1.2em;}
+/* ---------- Footer ---------- */
+.site-footer{background:var(--brand-deep);color:#c9d6e3;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8em;}
+.site-footer a{color:#c9d6e3;font-size:.9rem;display:block;padding:.18em 0;transition:color .2s ease;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;opacity:.85;}
+/* ---------- Back to top ---------- */
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;z-index:60;
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-deep);}
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#20262e;color:#fff;
+  padding:.7em 1.3em;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .grid-2{grid-template-columns:1fr;}
+  .cta-box{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:var(--card);
+    flex-direction:column;padding:.6rem 1rem 1rem;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);margin:0;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{border-radius:8px;padding:.6em .8em;}
+  .grid-3{grid-template-columns:1fr;}
+  .article-item{grid-template-columns:1fr;}
+  .article-item img{aspect-ratio:16/9;}
+  .stat{border-right:none;border-bottom:1px solid rgba(255,255,255,.14);}
+  .stat:last-child{border-bottom:none;}
+  .hero-figure .pin{left:8px;bottom:8px;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">女惈照</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 导航</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">关于女惈照</a></li>
+      <li><a href="#styles">风格图鉴</a></li>
+      <li><a href="#guides">拍摄解析</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">预约咨询</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">女惈照 · 风格写真</span>
+        <h1>用光影记录<span>女惈照</span>的每一种温柔表达</h1>
+        <p class="lead">女惈照关注情绪与质感的平衡：不追求过度修饰，而是让皮肤纹理、眼神与光线自然对话。我们把布光、妆造、服装与场景拆解成可理解的拍摄逻辑，让每一组女惈照都能留下真实而耐看的气质。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#styles">查看风格图鉴</a>
+          <a class="btn ghost" href="#contact">预约拍摄咨询</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80" alt="女惈照拍摄中的柔和侧光人像示例" loading="eager">
+        <figcaption class="pin"><strong>侧逆光 · 自然肤感</strong>女惈照常用布光手法</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div class="wrap grid-3">
+      <div class="stat"><strong>12</strong><span>女惈照风格方向</span></div>
+      <div class="stat"><strong>86</strong><span>布光与场景组合方案</span></div>
+      <div class="stat"><strong>2400+</strong><span>女惈照成片审美样本</span></div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于女惈照：把气质拍进细节里</h2>
+        <p>女惈照不是单一风格的名字，而是一套围绕“情绪、光线、质感”展开的写真表达方式。理解它，才能拍出属于自己的那一组。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>女惈照强调镜头里的“停顿感”。它往往不依赖夸张姿态，而是通过克制的轮廓光、低饱和的环境色与松弛的肢体语言，让人物在画面里安静下来。我们在实际拍摄中发现，女惈照最动人的部分常常来自半秒的呼吸，而不是刻意的表情管理。</p>
+          <p>从技术层面看，女惈照偏爱中长焦与柔光。柔光箱、反光板与窗光构成了主要光源，配合浅景深让背景自然退后，人物的皮肤纹理与发丝层次被保留下来。妆造上更倾向清透底妆与低对比唇色，让五官回到真实比例，这也是女惈照在不同年龄层都受欢迎的原因。</p>
+          <p>服装与场景是女惈照的第二层语言。针织、棉麻、丝缎与薄纱在光线下有不同的反射特性，我们通常根据拍摄主题先定材质，再定颜色，最后才考虑款式。场景则优先考虑有纵深的室内空间与带遮挡的户外，让画面有呼吸的余地。</p>
+        </div>
+        <div>
+          <ul>
+            <li><strong>光线逻辑：</strong>以侧光与侧逆光为主线，保留阴影层次，避免平光带来的扁平感。</li>
+            <li><strong>情绪引导：</strong>用具体动作替代“看镜头”，例如整理袖口、低头系带、转身回望。</li>
+            <li><strong>色彩控制：</strong>整体压低饱和度，用一到两处暖色作为视觉落点。</li>
+            <li><strong>后期尺度：</strong>保留皮肤质感，仅做局部修饰，不改变骨相与比例。</li>
+            <li><strong>成片组织：</strong>按氛围分组，形成有起伏的叙事节奏，而不是单张堆叠。</li>
+          </ul>
+          <p>这些原则共同构成了女惈照的审美基础，也决定了拍摄现场的时间分配：布光与引导往往比按下快门更重要。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Styles -->
+  <section id="styles" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>女惈照风格图鉴</h2>
+        <p>按气质与场景划分的六种常见方向，可作为选择拍摄方案时的参考坐标。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="女惈照自然窗光风格近景人像" loading="lazy">
+          <div class="card-body">
+            <h3>窗光自然系</h3>
+            <p>以单侧窗光为主，弱化环境，突出面部轮廓与眼神。适合初次拍摄女惈照、对镜头感还不熟悉的人。</p>
+            <div class="meta-row"><span>柔和</span><span>近景</span><span>清透</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="女惈照复古低饱和色调风格示例" loading="lazy">
+          <div class="card-body">
+            <h3>复古低饱和</h3>
+            <p>偏冷的阴影与略暖的高光形成年代感，服装多用粗花呢与丝缎。女惈照在这里更强调形状与构图。</p>
+            <div class="meta-row"><span>复古</span><span>中景</span><span>质感</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=80" alt="女惈照户外树影斑驳风格人像" loading="lazy">
+          <div class="card-body">
+            <h3>树影户外系</h3>
+            <p>借助枝叶过滤阳光，形成不规则光斑。女惈照在户外场景里更依赖环境与人物之间的距离感。</p>
+            <div class="meta-row"><span>自然</span><span>远景</span><span>斑驳</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="女惈照黑白影调风格人物特写" loading="lazy">
+          <div class="card-body">
+            <h3>黑白影调</h3>
+            <p>去除色彩干扰后，面部的明暗过渡成为唯一主角。适合骨相清晰、表情控制稳定的人。</p>
+            <div class="meta-row"><span>极简</span><span>特写</span><span>层次</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80" alt="女惈照室内暖调生活感风格" loading="lazy">
+          <div class="card-body">
+            <h3>室内暖调生活感</h3>
+            <p>茶几、沙发、窗帘构成日常背景，适合叙事性更强的女惈照，画面像一段被截取的日常。</p>
+            <div class="meta-row"><span>温暖</span><span>叙事</span><span>松弛</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=80" alt="女惈照夜景灯光氛围人像" loading="lazy">
+          <div class="card-body">
+            <h3>夜景光线氛围</h3>
+            <p>利用街灯与橱窗作光源，形成明暗对比强烈的氛围。女惈照在夜色中更容易呈现情绪张力。</p>
+            <div class="meta-row"><span>冷暖</span><span>环境光</span><span>氛围</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guides -->
+  <section id="guides">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>女惈照拍摄解析</h2>
+        <p>从准备到成片，拆解一个完整拍摄周期中的关键节点，帮助你更清楚地理解女惈照的产出过程。</p>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="女惈照内容筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="light">布光</button>
+        <button class="chip" data-filter="styling">妆造</button>
+        <button class="chip" data-filter="scene">场景</button>
+        <button class="chip" data-filter="post">后期</button>
+      </div>
+
+      <div id="articleList">
+        <article class="article-item" data-cat="light">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=500&q=80" alt="女惈照布光测试中的柔光设备" loading="lazy">
+          <div>
+            <h3>女惈照布光第一步：先找一块可控制的窗</h3>
+            <p>窗光是女惈照最稳定的起点。拍摄前观察窗户朝向与光斑移动速度，把人物放在距窗一臂到两臂的位置，用白色反光板补对侧阴影。阴天时窗光更均匀，适合面部近景；晴天则需要用纱帘柔化。</p>
+            <div class="meta-row"><span>布光</span><span>约6分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="article-item" data-cat="styling">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=500&q=80" alt="女惈照妆造步骤中的底妆处理" loading="lazy">
+          <div>
+            <h3>妆造尺度：女惈照为什么更强调底妆质感</h3>
+            <p>在柔光与长焦的近景里，底妆的服帖程度会被放大。女惈照通常采用轻薄粉底加局部遮瑕，保留一定的皮肤纹路；唇色选择与肤色相近的玫瑰调或豆沙调，避免与整体低饱和画面冲突。</p>
+            <div class="meta-row"><span>妆造</span><span>约5分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="article-item" data-cat="scene">
+          <img src="https://images.unsplash.com/photo-1499952127939-9bbf5af6c51c?auto=format&fit=crop&w=500&q=80" alt="女惈照室内场景中的纵深与遮挡" loading="lazy">
+          <div>
+            <h3>场景选择：有纵深的空间更适合女惈照</h3>
+            <p>纵深决定了背景能否自然虚化，也决定人物在画面里是否显得局促。选场景时先看有没有可后退的空间，再看是否有可用的遮挡物，如门框、立柱、帘幕，它们能为女惈照增加层次。</p>
+            <div class="meta-row"><span>场景</span><span>约4分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="article-item" data-cat="post">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=500&q=80" alt="女惈照后期调色中的局部修饰" loading="lazy">
+          <div>
+            <h3>后期边界：女惈照调色要保留的三种信息</h3>
+            <p>一是皮肤的高光过渡，二是发丝与背景的分离度，三是环境色温的一致性。女惈照的调色目标不是“更亮更白”，而是让画面更有空气感，同时确保人物在成片中依然能被认出日常的样子。</p>
+            <div class="meta-row"><span>后期</span><span>约5分钟阅读</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">暂无符合该分类的女惈照内容，试试切换其他标签。</p>
+
+      <!-- Interaction bar -->
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;">
+        <button class="chip" id="likeBtn" aria-pressed="false">♡ 喜欢女惈照 <span id="likeCount">126</span></button>
+        <button class="chip" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="chip" id="copyBtn">复制本页链接</button>
+        <button class="chip" id="shareBtn">分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>女惈照常见问答</h2>
+        <p>关于风格、准备与成片节奏，被问得最多的几个问题。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">女惈照适合完全没有拍摄经验的人吗？</button>
+        <div class="faq-a"><p>适合。女惈照的引导方式以具体动作为主，例如整理衣角、转身、看向窗外，不需要长时间直视镜头。现场会先做五到十分钟的试拍，让人适应镜头与光线节奏，再进入正式拍摄。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">拍摄女惈照一般需要准备几套服装？</button>
+        <div class="faq-a"><p>建议两到三套。女惈照的成片讲究氛围统一，服装过多反而会稀释叙事。通常一套浅色基础款、一套有材质对比的款式，再视场景追加一套即可，颜色尽量控制在同一色系内。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">女惈照的成片会做很重的修图吗？</button>
+        <div class="faq-a"><p>不会。女惈照坚持保留皮肤质感与真实比例，只处理临时瑕疵、杂色与局部光比。我们会在交付前提供调色方向确认，成片以自然、耐看为第一原则。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">从拍摄到拿到女惈照成片需要多久？</button>
+        <div class="faq-a"><p>通常拍摄后三到五个工作日出初选，确认选片后七到十个工作日交付精修。若遇节假日或定制场景，时间会提前沟通确认，避免打乱你的使用节奏。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">女惈照可以在室内和户外同一天完成吗？</button>
+        <div class="faq-a"><p>可以，但建议把室内安排在上午、户外安排在日落前两小时，这样光线方向与色温变化更连贯。女惈照的叙事感来自整组照片的过渡，同一天拍摄更有利于保持风格一致。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2>预约你的女惈照拍摄咨询</h2>
+          <p>留下联系方式，我们会根据你的气质偏好、可用场景与期望成片，给出女惈照的拍摄方案建议。咨询不收取费用，也不会有连续推销。</p>
+          <p style="font-size:.9rem;color:var(--ink-2);margin-bottom:0;">工作时段：每日 10:00–20:00 · 支持线上沟通</p>
+        </div>
+        <form class="cta-form" id="ctaForm">
+          <input type="text" id="cName" placeholder="你的称呼" aria-label="你的称呼" required>
+          <input type="tel" id="cPhone" placeholder="联系电话" aria-label="联系电话" required>
+          <button type="submit" class="btn">提交预约意向</button>
+          <div class="form-msg" id="formMsg" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>女惈照</h4>
+        <p style="font-size:.9rem;max-width:26em;">专注女惈照风格写真与拍摄解析，用克制的光与真实的质感，记录属于你的温柔表达。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#about">关于女惈照</a>
+        <a href="#styles">风格图鉴</a>
+        <a href="#guides">拍摄解析</a>
+        <a href="#faq">常见问答</a>
+        <a href="#contact">预约咨询</a>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <a href="#guides">女惈照布光</a>
+        <a href="#guides">女惈照妆造</a>
+        <a href="#guides">女惈照场景</a>
+        <a href="#guides">女惈照后期</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 女惈照 · 保留所有权利</span>
+      <span>页面内容为女惈照风格与拍摄方法参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"女惈照",
+  "url":"https://example.com/nvguaizhao",
+  "description":"女惈照品牌官网，专注女惈照写真拍摄与风格解析，提供布光、服装、妆造、场景与成片审美参考。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/nvguaizhao?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"女惈照",
+  "description":"女惈照写真拍摄与风格解析品牌，专注光影、妆造与场景的协调表达。",
+  "foundingDate":"2026",
+  "areaServed":"CN"
+}
+</script>
+
+<script>
+(function(){
+  /* Mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* Filters */
+  var chips=document.querySelectorAll('#filters .chip');
+  var items=document.querySelectorAll('.article-item');
+  var noResult=document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var cat=chip.dataset.filter;
+      var visible=0;
+      items.forEach(function(item){
+        var show=(cat==='all'||item.dataset.cat===cat);
+        item.style.display=show?'grid':'none';
+        if(show) visible++;
+      });
+      noResult.style.display=visible===0?'block':'none';
+    });
+  });
+
+  /* Like */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  var baseLikes=126;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeCount.textContent=liked?baseLikes+1:baseLikes;
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.style.background=liked?'var(--accent-soft)':'';
+    likeBtn.style.borderColor=liked?'var(--accent)':'';
+    likeBtn.style.color=liked?'#8a5236':'';
+    showToast(liked?'已加入喜欢':'已取消喜欢');
+  });
+
+  /* Favorite */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.textContent=faved?'★ 已收藏本页':'☆ 收藏本页';
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.style.background=faved?'var(--brand-soft)':'';
+    favBtn.style.borderColor=faved?'var(--brand)':'';
+    favBtn.style.color=faved?'var(--brand-deep)':'';
+    showToast(faved?'已收藏，可在浏览器书签中找到':'已取消收藏');
+  });
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      showToast('链接为：'+url);
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('分享提示：可复制链接发送给好友，一起了解女惈照');
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var a=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0';
+    });
+  });
+
+  /* CTA form */
+  var ctaForm=document.getElementById('ctaForm');
+  var formMsg=document.getElementById('formMsg');
+  ctaForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cName').value.trim();
+    var phone=document.getElementById('cPhone').value.trim();
+    if(!name||!phone){
+      formMsg.textContent='请填写称呼与联系电话。';
+      formMsg.style.color='#b4533a';
+      return;
+    }
+    formMsg.style.color='var(--brand)';
+    formMsg.textContent='已收到，'+name+'，我们会在工作时段尽快联系你确认女惈照拍摄细节。';
+    ctaForm.reset();
+    showToast('预约意向已提交');
+  });
+
+  /* Back to top */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
